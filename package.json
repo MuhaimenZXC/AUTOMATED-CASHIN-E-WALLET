@@ -1,0 +1,51 @@
+{
+    "name": "cashin-kiosk",
+    "version": "1.0.0",
+    "description": "Automated Cash-In Kiosk Frontend",
+    "main": "electron/main.js",
+    "scripts": {
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "electron": "electron .",
+        "electron-dev": "concurrently \"npm start\" \"wait-on http://localhost:3000 && electron .\"",
+        "package": "npm run build && electron-builder"
+    },
+    "dependencies": {
+        "axios": "^1.6.0",
+        "framer-motion": "^10.16.0",
+        "qrcode.react": "^4.2.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-router-dom": "^6.20.0"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.0",
+        "electron": "^27.0.0",
+        "electron-builder": "^24.6.0",
+        "react-scripts": "5.0.1",
+        "wait-on": "^7.2.0"
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "build": {
+        "appId": "com.kiosk.cashin",
+        "productName": "Cash-In Kiosk",
+        "directories": {
+            "output": "dist"
+        },
+        "win": {
+            "target": "nsis",
+            "icon": "public/icon.ico"
+        }
+    }
+}

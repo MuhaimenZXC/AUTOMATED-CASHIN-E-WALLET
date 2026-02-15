@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.66cd038a.css",
+    "main.js": "/static/js/main.3207fd7b.js",
+    "static/media/jaker_logo.png": "/static/media/jaker_logo.25eecd72304fd9cbd64e.png",
+    "static/media/g_logo.png": "/static/media/g_logo.e3e51d9b2806eddc594f.png",
+    "index.html": "/index.html",
+    "main.66cd038a.css.map": "/static/css/main.66cd038a.css.map",
+    "main.3207fd7b.js.map": "/static/js/main.3207fd7b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.66cd038a.css",
+    "static/js/main.3207fd7b.js"
+  ]
+}
